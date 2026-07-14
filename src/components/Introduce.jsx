@@ -8,6 +8,7 @@ import { useRef } from "react";
 const Skills = dynamic(() => import("../components/Skills"));
 
 import AboutMe from "../components/AboutMe";
+import HomeHighlights from "../components/HomeHighlights";
 
 export default function () {
     const introRef = useRef(null);
@@ -42,6 +43,7 @@ export default function () {
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.2 }}
             >
+                <HomeHighlights />
                 <motion.div
                     className="flex justify-center mb-12"
                     variants={{

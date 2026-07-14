@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
 import { ThemeProvider } from "../components/ThemeProvider";
 
 const geistSans = Geist({
@@ -39,6 +40,7 @@ export default function RootLayout({ children }) {
                     <main className="flex-grow-1 relative border-4 border-b-0 border-foreground">
                         {children}
                     </main>
+                    <Footer />
                 </ThemeProvider>
             </body>
         </html>

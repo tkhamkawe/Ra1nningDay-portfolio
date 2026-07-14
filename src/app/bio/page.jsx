@@ -3,6 +3,7 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 
 import AboutMe from "../../components/AboutMe";
+import ProfessionalExperience from "../../components/ProfessionalExperience";
 import Skills from "../../components/Skills";
 import { motion } from "framer-motion";
 
@@ -47,7 +48,7 @@ export default function About() {
                     </h1>
                 </motion.div>
                 <motion.div
-                    className="grid grid-cols-1 lg:grid-cols-[2fr_2.5fr] gap-8 md:gap-12"
+                    className="grid grid-cols-1 items-stretch lg:grid-cols-2 gap-8 md:gap-12"
                     variants={{
                         hidden: { opacity: 0 },
                         visible: {
@@ -60,6 +61,7 @@ export default function About() {
                     }}
                 >
                     <motion.div
+                        className="h-full"
                         variants={{
                             hidden: { opacity: 0, x: -50 },
                             visible: {
@@ -73,6 +75,7 @@ export default function About() {
                     </motion.div>
 
                     <motion.div
+                        className="h-full"
                         variants={{
                             hidden: { opacity: 0, x: 50 },
                             visible: {
@@ -85,6 +88,7 @@ export default function About() {
                         <Skills />
                     </motion.div>
                 </motion.div>
+                <ProfessionalExperience />
             </motion.div>
             <motion.div
                 className="absolute w-[300px] md:w-[880px] h-[300px] md:h-[880px] bg-radial-[at_25%_25%] to-75% rounded-full rounded-bl-4xl from-[#dddddd] top-100 right-[50] md:right-[100] opacity-40"
