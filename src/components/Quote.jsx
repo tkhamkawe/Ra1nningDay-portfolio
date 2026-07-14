@@ -69,7 +69,7 @@ export default function Quote() {
                                 <motion.img
                                     src={like.img}
                                     alt={like.topic}
-                                    className="w-[100px] h-[100px] mb-8"
+                                    className="w-[100px] h-[100px] mb-8 dark:invert"
                                     whileHover={{
                                         scale: 1.1,
                                         rotate: 5,
