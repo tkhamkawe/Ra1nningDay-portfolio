@@ -22,7 +22,7 @@ export default function SocialBubble() {
                     href={social.link}
                     key={index}
                     type="button"
-                    className="p-3 rounded-full bg-black text-white shadow-md transition hover:bg-[#fefeff] hover:text-black cursor-pointer focus:outline-none"
+                    className="p-3 rounded-full bg-primary text-primary-foreground shadow-md transition hover:bg-card hover:text-card-foreground cursor-pointer focus:outline-none"
                     target="__blank"
                 >
                     <svg

@@ -62,7 +62,7 @@ export default function Quote() {
                     {likes.map((like, index) => (
                         <motion.div
                             key={index}
-                            className="bg-white border-4 border-black p-8 shadow-[8px_8px_0_0_#000] hover:shadow-[12px_12px_0_0_#000] transition-all duration-300"
+                            className="bg-card text-card-foreground border-4 border-foreground p-8 shadow-[8px_8px_0_0_#000] hover:shadow-[12px_12px_0_0_#000] transition-all duration-300"
                             variants={itemVariants}
                         >
                             <div className="flex flex-col items-center">

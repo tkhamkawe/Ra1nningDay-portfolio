@@ -33,17 +33,17 @@ export default function HeroRight() {
     }, [text, isDeleting]);
     return (
         <>
-            <h1 className="text-4xl font-mono mb-10 mt-0 md:mt-10 z-10 font-semibold text-center md:text-left text-gray-800">
+            <h1 className="text-4xl font-mono mb-10 mt-0 md:mt-10 z-10 font-semibold text-center md:text-left text-foreground">
                 {text}
                 <span className="animate-blink">|</span>
             </h1>
-            <h2 className="text-4xl px-4 md:px-0 lg:text-[65px] md:text-7xl mb-15 font-serif tracking-normal antialiased text-center md:text-left text-gray-600 animate-slide-right">
+            <h2 className="text-4xl px-4 md:px-0 lg:text-[65px] md:text-7xl mb-15 font-serif tracking-normal antialiased text-center md:text-left text-muted-foreground animate-slide-right">
                 Passionate to{" "}
-                <span className="font-[roboto] text-black uppercase">
+                <span className="font-[roboto] text-foreground uppercase">
                     create
                 </span>{" "}
                 <br />
-                <span className="font-[roboto] text-black uppercase">
+                <span className="font-[roboto] text-foreground uppercase">
                     efficiency
                 </span>{" "}
                 both Frontend & Backend
@@ -51,7 +51,7 @@ export default function HeroRight() {
             <div className="flex justify-center md:justify-start">
                 <a
                     href="/bio"
-                    className="bg-black border-1 font-mono text-white font-semibold px-7 py-4 hover:bg-[#f0f0f0] hover:border-1 hover:border-black hover:text-black"
+                    className="bg-primary border-1 border-foreground font-mono text-primary-foreground font-semibold px-7 py-4 hover:bg-card hover:text-card-foreground"
                 >
                     More About Me ＞
                 </a>

@@ -21,7 +21,7 @@ export function ModeToggle() {
     return (
         <button
             onClick={toggleTheme}
-            className="p-2 border-2 border-black rounded-md hover:bg-black dark:text-black hover:text-white transition-colors duration-300"
+            className="p-2 border-2 border-foreground text-foreground rounded-md hover:bg-foreground hover:text-background transition-colors duration-300"
         >
             {resolvedTheme === "dark" ? (
                 <Sun className="h-[1.2rem] w-[1.2rem] transition-all" />
