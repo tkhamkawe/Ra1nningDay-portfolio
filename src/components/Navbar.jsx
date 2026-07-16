@@ -55,6 +55,14 @@ export default function Navbar() {
                                     Projects
                                 </span>
                             </Link>
+                            <Link
+                                href="/portfolio"
+                                className="hover:border-b-2 hover:border-foreground transition"
+                            >
+                                <span className="text-lg text-foreground">
+                                    Portfolio
+                                </span>
+                            </Link>
                         </div>
 
                         {/* Toggle Menu */}
@@ -102,6 +110,12 @@ export default function Navbar() {
                             className="block py-2 px-4 text-foreground hover:bg-foreground/10"
                         >
                             <span className="text-lg">Projects</span>
+                        </Link>
+                        <Link
+                            href="/portfolio"
+                            className="block py-2 px-4 text-foreground hover:bg-foreground/10"
+                        >
+                            <span className="text-lg">Portfolio</span>
                         </Link>
                         <Link
                             href="/contact"
