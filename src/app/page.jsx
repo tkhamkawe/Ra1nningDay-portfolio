@@ -28,13 +28,13 @@ function Section({ id, title, children }) {
 export default function Home() {
     return (
         <>
-            <SiteHeader showName={false} />
+            <SiteHeader />
             <main>
                 <div className="grid items-end gap-9 pt-4 sm:grid-cols-[1fr_15rem] sm:gap-10 md:grid-cols-[1fr_18rem]">
                     <div>
-                        <h1 className="text-[2.75rem] font-bold leading-none tracking-[-0.035em] sm:text-6xl md:text-7xl">
-                            {profile.name.split(" ").map((part) => (
-                                <span key={part} className="block">{part} </span>
+                        <h1 className="text-[clamp(2rem,10.4vw,2.75rem)] font-bold leading-[1.05] tracking-[-0.035em] md:text-[3.75rem]">
+                            {profile.nameLines.map((line) => (
+                                <span key={line} className="block">{line} </span>
                             ))}
                         </h1>
                         <p className="mt-6 max-w-[24em] text-xl leading-snug sm:text-2xl sm:leading-snug">
@@ -57,7 +57,7 @@ export default function Home() {
                     <div className="relative h-[19rem] overflow-hidden rounded sm:h-[22rem] md:h-[25rem]">
                         <Image
                             src="/hero.jpg"
-                            alt="Plam at a desk, looking at a screen"
+                            alt="Palm at a desk, looking at a screen"
                             fill
                             priority
                             sizes="(max-width: 640px) 100vw, 288px"

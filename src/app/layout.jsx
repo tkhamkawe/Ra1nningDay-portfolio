@@ -11,8 +11,8 @@ const manrope = Manrope({
 
 export const metadata = {
     title: {
-        default: `${profile.name}, software engineer`,
-        template: `%s | ${profile.name}`,
+        default: `${profile.name} | ${profile.wordmark}`,
+        template: `%s | ${profile.wordmark}`,
     },
     description: profile.description,
 };

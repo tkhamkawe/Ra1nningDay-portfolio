@@ -1,13 +1,20 @@
 // All site copy lives here. Edit this file to change text, links, jobs or projects.
 
+// The name, wordmark, account links and contact address below are the only copies in the code.
 export const profile = {
-    name: "Plam Khamkawe",
+    name: "Tossaporn (Palm) Khamkawe",
+    nameLines: ["Tossaporn (Palm)", "Khamkawe"],
+    wordmark: "PTK",
     description: "Software engineer connecting systems, data and AI.",
     location: "Thailand",
     study: "Bangkok University, IT & Innovation",
     about: "I build software that connects systems, data and intelligence into scalable solutions. My goal is to simplify complexity, so people and organizations can achieve more with fewer resources.",
 };
 
+// Contact form messages go here. Only the server reads it; do not show it on a page.
+export const contactRecipient = "tkhamkawe@gmail.com";
+
+// Only link accounts that are live.
 export const socials = [
     { label: "GitHub", href: "https://github.com/Ra1nningDay" },
     { label: "Facebook", href: "https://www.facebook.com/tossaporn.khamkawe" },
