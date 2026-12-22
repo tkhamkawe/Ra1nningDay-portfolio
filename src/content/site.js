@@ -16,7 +16,7 @@ export const contactRecipient = "tkhamkawe@gmail.com";
 
 // Only link accounts that are live.
 export const socials = [
-    { label: "GitHub", href: "https://github.com/palmtk" },
+    { label: "GitHub", href: "https://github.com/tkhamkawe" },
     { label: "Facebook", href: "https://www.facebook.com/tossaporn.khamkawe" },
 ];
 
@@ -176,7 +176,6 @@ export const projects = [
                 { src: "/projects/notify.png", width: 1919, height: 962, caption: "Caregiver search and message notifications" },
                 { src: "/projects/chat.png", width: 1915, height: 911, caption: "Chat with a caregiver" },
                 { src: "/projects/profile.png", width: 1078, height: 436, caption: "Member profile and posts" },
-                { src: "/projects/edit-profile.png", width: 1073, height: 602, caption: "Profile settings" },
                 { src: "/projects/ref/3.jpg", width: 1477, height: 1108, caption: "Presenting the project at a competition" },
                 { src: "/projects/ref/1.jpg", width: 1079, height: 1514, caption: "Certificate from the provincial round" },
                 { src: "/projects/ref/2.jpg", width: 1079, height: 1523, caption: "Certificate from the southern regional round" },
