@@ -160,6 +160,31 @@ export const projects = [
         tags: ["AI agents", "Proof of concept"],
     },
     {
+        slug: "bu-studymate",
+        title: "BU StudyMate",
+        year: "2026",
+        summary:
+            "AI assistant that helps Bangkok University students find campus information on LINE and the web.",
+        tags: ["LINE", "RAG"],
+    },
+    {
+        slug: "monday-nails",
+        title: "Monday Nails",
+        year: "2025",
+        href: "https://monday-nails.vercel.app",
+        summary:
+            "Public website and operations dashboard for a nail studio, with work tickets and revenue summaries.",
+        tags: ["Next.js", "PostgreSQL"],
+    },
+    {
+        slug: "smart-waste-detective",
+        title: "Smart Waste Detective",
+        year: "2026",
+        summary:
+            "Bangkok University course project that identifies waste types from photos in the browser.",
+        tags: ["YOLO", "CLIP"],
+    },
+    {
         slug: "carebridge",
         title: "CareBridge",
         year: "2024",
