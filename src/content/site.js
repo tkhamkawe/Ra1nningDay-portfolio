@@ -16,7 +16,7 @@ export const contactRecipient = "tkhamkawe@gmail.com";
 
 // Only link accounts that are live.
 export const socials = [
-    { label: "GitHub", href: "https://github.com/Ra1nningDay" },
+    { label: "GitHub", href: "https://github.com/palmtk" },
     { label: "Facebook", href: "https://www.facebook.com/tossaporn.khamkawe" },
 ];
 
