@@ -1,7 +1,7 @@
 import { Resend } from "resend";
 import { NextResponse } from "next/server";
+import { contactRecipient } from "@/content/site";
 
-const recipient = "tkhamkawe@gmail.com";
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function readText(value, maxLength) {
@@ -41,7 +41,7 @@ export async function POST(request) {
     const resend = new Resend(process.env.RESEND_API_KEY);
     const { error } = await resend.emails.send({
         from: process.env.CONTACT_FROM_EMAIL,
-        to: [recipient],
+        to: [contactRecipient],
         replyTo: email,
         subject: `[Portfolio contact] ${subject}`,
         text: [

@@ -1,11 +1,18 @@
-import { portfolioLastUpdated } from "@/lib/site-data";
+import Link from "next/link";
+import { profile } from "@/content/site";
+
+const linkClass = "py-1.5 transition-colors hover:text-foreground";
 
 export default function Footer() {
     return (
-        <footer className="border-4 border-foreground bg-card px-4 py-5 text-card-foreground">
-            <div className="container mx-auto flex flex-col gap-2 font-mono text-sm md:flex-row md:items-center md:justify-between">
-                <p>© {new Date().getFullYear()} Ra1nningDay</p>
-                <p className="text-muted-foreground">Last updated: {portfolioLastUpdated}</p>
+        <footer className="mt-auto pt-20 sm:pt-28">
+            <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-2 border-t border-line py-7 text-sm text-muted">
+                <p>© {new Date().getFullYear()} {profile.name}</p>
+                <nav aria-label="Footer" className="flex flex-wrap gap-x-6">
+                    <Link href="/project" className={linkClass}>Projects</Link>
+                    <Link href="/portfolio" className={linkClass}>PDF portfolio</Link>
+                    <Link href="/contact" className={linkClass}>Contact</Link>
+                </nav>
             </div>
         </footer>
     );

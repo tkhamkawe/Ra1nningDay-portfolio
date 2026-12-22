@@ -1,7 +1,18 @@
-import ProjectGrid from "@/components/ProjectGrid";
-import { getPublishedProjects } from "@/lib/projects";
+import PageTitle from "@/components/PageTitle";
+import ProjectList from "@/components/ProjectList";
+import SiteHeader from "@/components/SiteHeader";
+import { projects } from "@/content/site";
 
-export default async function ProjectsPage() {
-    const projects = await getPublishedProjects();
-    return <div className="mt-15"><ProjectGrid projects={projects} /></div>;
+export const metadata = { title: "Projects" };
+
+export default function ProjectsPage() {
+    return (
+        <>
+            <SiteHeader />
+            <main>
+                <PageTitle>Projects</PageTitle>
+                <ProjectList projects={projects} headingLevel="h2" />
+            </main>
+        </>
+    );
 }
