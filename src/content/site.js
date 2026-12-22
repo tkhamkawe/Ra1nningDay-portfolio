@@ -168,14 +168,6 @@ export const projects = [
         tags: ["LINE", "RAG"],
     },
     {
-        slug: "medlab",
-        title: "Medlab",
-        year: "2026",
-        summary:
-            "Care routing and caregiver coordination app with booking, caregiver matching, route planning, staff messaging and AI chat.",
-        tags: ["Next.js", "PostgreSQL"],
-    },
-    {
         slug: "monday-nails",
         title: "Monday Nails",
         year: "2025",
