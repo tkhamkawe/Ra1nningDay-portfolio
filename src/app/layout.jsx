@@ -1,46 +1,36 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/Navbar";
-import Footer from "../components/Footer";
-import { ThemeProvider } from "../components/ThemeProvider";
+import Footer from "@/components/Footer";
+import { ThemeProvider } from "@/components/ThemeProvider";
+import { profile } from "@/content/site";
 
-const geistSans = Geist({
-    variable: "--font-geist-sans",
-    subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-    variable: "--font-geist-mono",
+const manrope = Manrope({
+    variable: "--font-manrope",
     subsets: ["latin"],
 });
 
 export const metadata = {
-    title: "Ra1nningDay Portfolio",
-    description: "welcome to my website!!",
+    title: {
+        default: `${profile.name}, software engineer`,
+        template: `%s | ${profile.name}`,
+    },
+    description: profile.description,
 };
 
 export default function RootLayout({ children }) {
     return (
-        <html lang="en" suppressHydrationWarning>
-            <head>
-                <link rel="preload" href="/hero.jpg" as="image" />
-                {/* Add preconnect for any external resources */}
-                <link rel="preconnect" href="https://fonts.googleapis.com" />
-            </head>
-            <body
-                className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen bg-background`}
-            >
+        <html lang="en" className={manrope.variable} suppressHydrationWarning>
+            <body className="bg-background font-sans text-foreground antialiased">
                 <ThemeProvider
                     attribute="class"
-                    defaultTheme="light"
+                    defaultTheme="system"
                     enableSystem
                     disableTransitionOnChange
                 >
-                    <Navbar />
-                    <main className="flex-grow-1 relative border-4 border-b-0 border-foreground">
+                    <div className="mx-auto flex min-h-dvh max-w-[58rem] flex-col px-5 sm:px-8">
                         {children}
-                    </main>
-                    <Footer />
+                        <Footer />
+                    </div>
                 </ThemeProvider>
             </body>
         </html>
