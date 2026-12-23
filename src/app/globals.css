@@ -9,6 +9,8 @@
     --muted: #6b6762;
     --line: #dedad4;
     --accent: #c94f16;
+    --panel: #f1ede7;
+    --mark: #f0763a;
 }
 
 .dark {
@@ -17,6 +19,7 @@
     --muted: #a09c96;
     --line: #2c2a28;
     --accent: #f0763a;
+    --panel: #191817;
 }
 
 @theme inline {
@@ -27,6 +30,8 @@
     --color-muted: var(--muted);
     --color-line: var(--line);
     --color-accent: var(--accent);
+    --color-panel: var(--panel);
+    --color-mark: var(--mark);
 }
 
 @layer base {

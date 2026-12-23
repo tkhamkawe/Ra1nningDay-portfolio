@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import Portrait from "@/components/Portrait";
 import ProjectList from "@/components/ProjectList";
 import SiteHeader from "@/components/SiteHeader";
 import SocialLinks from "@/components/SocialLinks";
@@ -45,16 +45,7 @@ export default function Home() {
                             {profile.study}
                         </p>
                     </div>
-                    <div className="relative h-[19rem] overflow-hidden rounded sm:h-[22rem] md:h-[25rem]">
-                        <Image
-                            src="/hero.jpg"
-                            alt="Palm at a desk, looking at a screen"
-                            fill
-                            priority
-                            sizes="(max-width: 640px) 100vw, 288px"
-                            className="object-cover object-[40%_48%]"
-                        />
-                    </div>
+                    <Portrait />
                 </div>
 
                 <Section id="about" title="About">
