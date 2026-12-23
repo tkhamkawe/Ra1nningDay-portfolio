@@ -8,7 +8,7 @@ const pdf = "/plam-portfolio.pdf";
 export default function PortfolioPage() {
     return (
         <>
-            <SiteHeader />
+            <SiteHeader current={null} />
             <main>
                 <PageTitle>PDF portfolio</PageTitle>
                 <p className="flex flex-wrap items-baseline gap-x-7 gap-y-1 text-lg">

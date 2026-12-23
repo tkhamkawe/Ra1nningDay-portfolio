@@ -30,7 +30,7 @@ export default async function ProjectPage({ params }) {
 
     return (
         <>
-            <SiteHeader />
+            <SiteHeader current="projects" />
             <main>
                 <PageTitle>{project.title}</PageTitle>
                 <p className="max-w-[38em] text-lg leading-relaxed">{project.detail.description}</p>

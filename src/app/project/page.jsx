@@ -8,7 +8,7 @@ export const metadata = { title: "Projects" };
 export default function ProjectsPage() {
     return (
         <>
-            <SiteHeader />
+            <SiteHeader current="projects" />
             <main>
                 <PageTitle>Projects</PageTitle>
                 <ProjectList projects={projects} headingLevel="h2" />
