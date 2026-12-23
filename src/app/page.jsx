@@ -1,10 +1,14 @@
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
 import ProjectList from "@/components/ProjectList";
 import SiteHeader from "@/components/SiteHeader";
 import SocialLinks from "@/components/SocialLinks";
-import { awards, education, experience, profile, projects } from "@/content/site";
+import { awards, education, experience, pages, profile, projects } from "@/content/site";
+import { homeJsonLd, pageMetadata } from "@/lib/seo";
+
+export const metadata = pageMetadata({ ...pages.home, path: "/" });
 
 const rowClass = "border-t border-line py-5 sm:grid sm:grid-cols-[11rem_1fr]";
 const moreClass = "inline-flex items-center gap-1.5 py-2 font-semibold hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-[5px]";
@@ -21,6 +25,7 @@ function Section({ id, title, children }) {
 export default function Home() {
     return (
         <>
+            <JsonLd data={homeJsonLd} />
             <SiteHeader />
             <main>
                 <div className="grid items-end gap-9 pt-8 sm:grid-cols-[1fr_15rem] sm:gap-10 md:grid-cols-[1fr_18rem] xl:pt-4">

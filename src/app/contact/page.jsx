@@ -2,8 +2,10 @@ import ContactForm from "@/components/ContactForm";
 import PageTitle from "@/components/PageTitle";
 import SiteHeader from "@/components/SiteHeader";
 import SocialLinks from "@/components/SocialLinks";
+import { pages } from "@/content/site";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "Contact" };
+export const metadata = pageMetadata({ ...pages.contact, path: "/contact" });
 
 export default function ContactPage() {
     return (

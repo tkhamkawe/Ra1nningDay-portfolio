@@ -1,11 +1,19 @@
 // All site copy lives here. Edit this file to change text, links, jobs or projects.
 
+// The site's public address, with no slash at the end. Canonical links, share tags, robots.txt, the sitemap and
+// structured data all read it from here, so a move to another domain is this one line.
+export const siteUrl = "https://ra1nning-day-portfolio.vercel.app";
+
 // The name, wordmark, account links and contact address below are the only copies in the code.
 export const profile = {
     name: "Tossaporn (Palm) Khamkawe",
     nameLines: ["Tossaporn (Palm)", "Khamkawe"],
+    fullName: "Tossaporn Khamkawe",
+    nickname: "Palm",
+    thaiName: "ทศพร คำแก้ว",
+    thaiNickname: "ปาล์ม",
+    jobTitle: "Backend & AI Engineer",
     wordmark: "TK",
-    description: "Software engineer connecting systems, data and AI.",
     location: "Thailand",
     study: "Bangkok University, IT & Innovation",
     about: [
@@ -15,10 +23,36 @@ export const profile = {
     ],
 };
 
-// The /about page. The description is the page's meta description; it only restates the headings below.
+// Title and description of each page in search results and shared links. Project pages build theirs from `projects`.
+export const pages = {
+    home: {
+        title: `${profile.fullName} (${profile.nickname}) | ${profile.jobTitle}, ${profile.location}`,
+        description:
+            "Backend engineer in Thailand building APIs, data pipelines, GIS services and AI agents. Work includes BU Tram, Labmove and factory software.",
+    },
+    about: {
+        title: `About ${profile.fullName} (${profile.nickname})`,
+        // Restates the headings in `aboutPage`.
+        description: "How I got here, why backend and Linux, what I'm working on, what the work taught me and where I'm going.",
+    },
+    projects: {
+        title: `Projects | ${profile.fullName}`,
+        description:
+            "Projects by Tossaporn Khamkawe, including campus tram tracking, home blood collection booking, scrap-yard point of sale, GIS services and AI agents.",
+    },
+    contact: {
+        title: `Contact | ${profile.fullName}`,
+        description: "Send Tossaporn Khamkawe a message about a project, role or collaboration idea.",
+    },
+    portfolio: {
+        title: `PDF portfolio | ${profile.fullName}`,
+        description: "The PDF portfolio of Tossaporn Khamkawe, a backend and AI engineer in Thailand. Read it in the browser or download it.",
+    },
+};
+
+// The /about page.
 export const aboutPage = {
     title: "About me",
-    description: "How I got here, why backend and Linux, what I'm working on, what the work taught me and where I'm going.",
     sections: [
         {
             heading: "How I got here",
