@@ -8,7 +8,7 @@ export const metadata = { title: "Contact" };
 export default function ContactPage() {
     return (
         <>
-            <SiteHeader />
+            <SiteHeader current="contact" />
             <main>
                 <PageTitle>Contact</PageTitle>
                 <p className="max-w-[38em] text-lg leading-relaxed">

@@ -6,19 +6,12 @@ import SiteHeader from "@/components/SiteHeader";
 import SocialLinks from "@/components/SocialLinks";
 import { awards, education, experience, profile, projects } from "@/content/site";
 
-const sections = [
-    { id: "about", label: "About" },
-    { id: "experience", label: "Experience" },
-    { id: "projects", label: "Projects" },
-    { id: "contact", label: "Contact" },
-];
-
 const rowClass = "border-t border-line py-5 sm:grid sm:grid-cols-[11rem_1fr]";
 const moreClass = "inline-flex items-center gap-1.5 py-2 font-semibold hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-[5px]";
 
 function Section({ id, title, children }) {
     return (
-        <section id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-8 pt-16 sm:pt-20">
+        <section id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-4 pt-16 sm:scroll-mt-0 sm:pt-20 xl:-scroll-mt-8">
             <h2 id={`${id}-heading`} className="mb-4 text-3xl font-bold tracking-tight">{title}</h2>
             {children}
         </section>
@@ -30,7 +23,7 @@ export default function Home() {
         <>
             <SiteHeader />
             <main>
-                <div className="grid items-end gap-9 pt-4 sm:grid-cols-[1fr_15rem] sm:gap-10 md:grid-cols-[1fr_18rem]">
+                <div className="grid items-end gap-9 pt-8 sm:grid-cols-[1fr_15rem] sm:gap-10 md:grid-cols-[1fr_18rem] xl:pt-4">
                     <div>
                         <h1 className="text-[clamp(2rem,10.4vw,2.75rem)] font-bold leading-[1.05] tracking-[-0.035em] md:text-[3.75rem]">
                             {profile.nameLines.map((line) => (
@@ -46,13 +39,6 @@ export default function Home() {
                             <span aria-hidden="true" className="size-[7px] rounded-full bg-accent" />
                             {profile.study}
                         </p>
-                        <nav aria-label="Sections" className="mt-6 flex flex-wrap gap-x-6 text-muted sm:-mb-2">
-                            {sections.map((section) => (
-                                <a key={section.id} href={`#${section.id}`} className="py-2 transition-colors hover:text-foreground">
-                                    {section.label}
-                                </a>
-                            ))}
-                        </nav>
                     </div>
                     <div className="relative h-[19rem] overflow-hidden rounded sm:h-[22rem] md:h-[25rem]">
                         <Image

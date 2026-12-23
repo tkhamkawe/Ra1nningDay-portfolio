@@ -19,7 +19,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
     return (
-        <html lang="en" className={manrope.variable} suppressHydrationWarning>
+        <html lang="en" data-scroll-behavior="smooth" className={manrope.variable} suppressHydrationWarning>
             <body className="bg-background font-sans text-foreground antialiased">
                 <ThemeProvider
                     attribute="class"
@@ -27,7 +27,7 @@ export default function RootLayout({ children }) {
                     enableSystem
                     disableTransitionOnChange
                 >
-                    <div className="mx-auto flex min-h-dvh max-w-[58rem] flex-col px-5 sm:px-8">
+                    <div className="mx-auto flex min-h-dvh max-w-[58rem] flex-col px-5 sm:px-8 xl:pt-19">
                         {children}
                         <Footer />
                     </div>

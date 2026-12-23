@@ -7,7 +7,7 @@ export const metadata = { title: "Page not found" };
 export default function NotFound() {
     return (
         <>
-            <SiteHeader />
+            <SiteHeader current={null} />
             <main>
                 <PageTitle>Page not found</PageTitle>
                 <p className="text-lg">
