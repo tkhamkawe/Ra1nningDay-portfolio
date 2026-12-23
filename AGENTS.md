@@ -1,4 +1,4 @@
-# PTK portfolio
+# TK portfolio
 
 Personal portfolio: Next.js 15 App Router, plain JS/JSX, Tailwind 4, next-themes. Front-end only, no database.
 

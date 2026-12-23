@@ -4,11 +4,65 @@
 export const profile = {
     name: "Tossaporn (Palm) Khamkawe",
     nameLines: ["Tossaporn (Palm)", "Khamkawe"],
-    wordmark: "PTK",
+    wordmark: "TK",
     description: "Software engineer connecting systems, data and AI.",
     location: "Thailand",
     study: "Bangkok University, IT & Innovation",
-    about: "I build software that connects systems, data and intelligence into scalable solutions. My goal is to simplify complexity, so people and organizations can achieve more with fewer resources.",
+    about: [
+        "I'm a backend engineer who feels most at home in Linux. I build APIs, data pipelines and system integrations that get messy services talking to each other reliably. Lately I've been designing AI agent workflows, where an orchestrator agent encoded with my own engineering taste directs sub-agents through the full software development cycle.",
+        "I want to help people who are held back by outdated software, or stuck repeating a problem that technology can already solve. My family are farmers, so farming is where I'd most like to make a difference.",
+        "I didn't start in tech. I was working in a restaurant and interning in hospital IT support when I found out how much I like solving problems.",
+    ],
+};
+
+// The /about page. The description is the page's meta description; it only restates the headings below.
+export const aboutPage = {
+    title: "About me",
+    description: "How I got here, why backend and Linux, what I'm working on, what the work taught me and where I'm going.",
+    sections: [
+        {
+            heading: "How I got here",
+            paragraphs: [
+                "I started out in a restaurant, first serving tables, then plating, then working as an assistant chef. At the same time I was an IT support intern at a hospital, fixing whatever broke that day.",
+                "There I met a senior programmer from Bangkok. I soaked up how they thought and how they looked at problems, and I admired it enough to try that path myself. I weighed embedded systems against web development and chose the web, because it was easier to start and to find a first job.",
+                "I entered business website competitions at vocational level, where most of the briefs were about healthcare. After my diploma I joined a software house as a full-stack developer, then moved to Bangkok for university. The work has grown from ordinary websites to AI agents.",
+            ],
+        },
+        {
+            heading: "Why backend and Linux",
+            paragraphs: [
+                "I like being close to where data begins, and seeing it travel clearly from one place to another. A service is just code running on a server, and anyone with the right permission can use its data.",
+                "Linux came from necessity. My computer wasn't powerful, and Windows spent its resources on features I never used. Linux gave me more control, and it led me into networking and servers. That is why I'm also drawn to DevOps.",
+            ],
+        },
+        {
+            heading: "What I'm working on",
+            paragraphs: [
+                "I build systems for agriculture and manufacturing, environmental and government projects, and education. I'm also building an orchestrator agent, encoded with my own engineering taste, that directs sub-agents through the full software development cycle.",
+                "At the core, I care about how data, architecture and business context fit together, so complex systems become simple and self-sustaining.",
+            ],
+        },
+        {
+            heading: "What the work taught me",
+            paragraphs: [
+                "Labmove and my GIS work stretched me the most. I had to learn maps and geospatial technology from the beginning, and talk with clients and other teams to understand what they needed.",
+                "I used to avoid speaking when I could. Those projects showed me that I can do more than sit behind a screen, and now I look for chances to work with people.",
+            ],
+        },
+        {
+            heading: "Where I'm going",
+            paragraphs: [
+                "I want my work to be useful beyond the companies I work for.",
+                "I'd like to start with farmers. My family farms, and many farmers still work with outdated methods and tools. I want to use what I know as an engineer to help them farm better, meet the standards buyers expect and keep learning.",
+                "Industry has the same problem. I already build software for factories and a recycling business, and I want to help more of them replace systems that hold them back, so people stop losing time to problems that technology can already solve.",
+                "To do that well, I need to grow too. Over the next two to three years I want to become a senior engineer who leads people well, bring my English to C1 so I can work with people beyond Thailand, and join communities where I can practise leading and put my skills to work for society.",
+            ],
+        },
+        {
+            heading: "Outside work",
+            paragraphs: ["I read novels, manga and manhwa, and I work out."],
+        },
+    ],
 };
 
 // Contact form messages go here. Only the server reads it; do not show it on a page.

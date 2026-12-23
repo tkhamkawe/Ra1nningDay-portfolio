@@ -53,7 +53,14 @@ export default function Home() {
                 </div>
 
                 <Section id="about" title="About">
-                    <p className="mb-9 max-w-[38em] text-lg leading-relaxed">{profile.about}</p>
+                    <div className="max-w-[38em] space-y-4 text-lg leading-relaxed">
+                        {profile.about.map((paragraph) => (
+                            <p key={paragraph}>{paragraph}</p>
+                        ))}
+                    </div>
+                    <Link href="/about" className={`${moreClass} mb-7 mt-3`}>
+                        More about me <ArrowRight aria-hidden="true" className="size-4 text-accent" />
+                    </Link>
                     <dl>
                         <div className={rowClass}>
                             <dt className="mb-2 text-sm text-muted sm:pt-0.5">Education</dt>
