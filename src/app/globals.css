@@ -9,6 +9,7 @@
     --muted: #6b6762;
     --line: #dedad4;
     --accent: #c94f16;
+    --disc: #f0763a;
 }
 
 .dark {
@@ -27,6 +28,7 @@
     --color-muted: var(--muted);
     --color-line: var(--line);
     --color-accent: var(--accent);
+    --color-disc: var(--disc);
 }
 
 @layer base {
