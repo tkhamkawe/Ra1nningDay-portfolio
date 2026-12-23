@@ -2,7 +2,7 @@ import { Manrope } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import { profile } from "@/content/site";
+import { pages, siteUrl } from "@/content/site";
 
 const manrope = Manrope({
     variable: "--font-manrope",
@@ -10,11 +10,9 @@ const manrope = Manrope({
 });
 
 export const metadata = {
-    title: {
-        default: `${profile.name} | ${profile.wordmark}`,
-        template: `%s | ${profile.wordmark}`,
-    },
-    description: profile.description,
+    metadataBase: new URL(siteUrl),
+    title: pages.home.title,
+    description: pages.home.description,
 };
 
 export default function RootLayout({ children }) {

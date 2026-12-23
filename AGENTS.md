@@ -8,6 +8,7 @@ Personal portfolio: Next.js 15 App Router, plain JS/JSX, Tailwind 4, next-themes
 
 ## Where things live
 - All copy, name, links, contact address, jobs, awards and projects: `src/content/site.js`. A project with `detail` gets a page at `/project/<slug>`.
+- Site address: `siteUrl` in `src/content/site.js`, the only copy. Page titles and descriptions for search: `pages` in the same file; a new page also needs `pageMetadata` (`src/lib/seo.js`) and a line in `src/app/sitemap.js`.
 - Colours for both modes: the `:root` and `.dark` blocks in `src/app/globals.css`. Check every visual change in dark and light.
 - PDF shown at `/portfolio`: `public/plam-portfolio.pdf` (its page count and size are written in `src/app/portfolio/page.jsx`).
 - Contact form: `src/app/api/contact/route.js` sends mail through Resend and returns 503 unless the names in `.env.example` are set.

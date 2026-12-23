@@ -4,7 +4,8 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import PageTitle from "@/components/PageTitle";
 import SiteHeader from "@/components/SiteHeader";
-import { projects } from "@/content/site";
+import { profile, projects } from "@/content/site";
+import { pageMetadata } from "@/lib/seo";
 
 const projectsWithPage = projects.filter((project) => project.detail);
 
@@ -19,7 +20,12 @@ async function findProject(params) {
 
 export async function generateMetadata({ params }) {
     const project = await findProject(params);
-    return project ? { title: project.title, description: project.summary } : {};
+    if (!project) return {};
+    return pageMetadata({
+        title: `${project.title} | ${profile.fullName}`,
+        description: project.summary,
+        path: `/project/${project.slug}`,
+    });
 }
 
 export default async function ProjectPage({ params }) {

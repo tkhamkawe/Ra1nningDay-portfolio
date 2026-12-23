@@ -21,6 +21,7 @@
 
 @theme inline {
     --font-sans: var(--font-manrope), "Segoe UI", system-ui, sans-serif;
+    --font-thai: var(--font-manrope), var(--font-noto-sans-thai), sans-serif;
     --color-background: var(--background);
     --color-foreground: var(--foreground);
     --color-muted: var(--muted);

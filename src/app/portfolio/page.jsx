@@ -1,7 +1,9 @@
 import PageTitle from "@/components/PageTitle";
 import SiteHeader from "@/components/SiteHeader";
+import { pages } from "@/content/site";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata = { title: "PDF portfolio" };
+export const metadata = pageMetadata({ ...pages.portfolio, path: "/portfolio" });
 
 const pdf = "/plam-portfolio.pdf";
 
